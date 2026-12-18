@@ -1,0 +1,306 @@
+/*== TEXT STYLING ==*/
+@font-face {
+		font-family:"New Rocker";
+		src: url("Fonts/New_Rocker/NewRocker-Regular.ttf");
+	}
+	@font-face{
+		font-family: "Tangerine";
+		src: url("Fonts/Tangerine/Tangerine-Regular.ttf");
+	}
+@font-face{
+		font-family: "Trattatello";
+		src: url("Fonts/Trattatello.ttf");
+	}
+
+body {
+	background: #294675;
+	line-height:1.5;
+} 
+
+#featuredImageBox img{
+	width: 75%;
+	height: auto;
+	margin: 0 auto;
+	
+}
+
+/*== CONTAINER SECTION STYLING ==*/
+
+#container {
+	width: 1275px;
+	max-width: 2000px;
+	margin: 0 auto;
+	display:grid; 
+	gap: 20px;
+	box-sizing: border-box;
+	background-color:#496B9C
+	
+}
+
+h1 {
+	font-family: "New Rocker", cursive;
+	color: #cad7df;
+}
+
+h2, h3 {
+	font-family: "Tangerine", cursive;
+	color: #789BD0;
+}
+
+p {
+	font-family: "Trattatello", cursive;
+	color: #C5D5EA;
+}
+
+.logo-title {
+	display: flex;
+	align-items: center;
+	gap: 15px;
+}
+
+.logo-title img {
+	width: 60px;
+	height:auto;
+	position:static;
+}
+
+.logo-title h1 {
+	margin: 0;
+	text-align: left;
+}
+.home-content {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 30px;
+align-items: center;
+padding: 20px
+}
+
+.about-us {
+	
+	background-color: #496B9C;
+	padding: 25px;
+	width: 450px;
+	margin: 20px;
+	border-radius: 10px;
+
+}
+.about-us h2 {
+	text-align: center;
+	margin-bottom: 0px;
+	background: #D9D4F2;
+
+}
+
+.about-us p {
+	text-align: left;
+	color: white;
+	
+}
+
+.album-cover img {
+	width:100%;
+	height: auto;
+}
+
+img {
+	display: block;
+	margin: left auto;
+
+}
+#contain {
+	width:800px;
+	border: 1px solid black;
+	margin: 0 auto;
+	background: white;
+}
+h1,h2 { 
+	text-align: center;
+}
+
+header {
+	background-image: url(images/moon-background.jpeg);
+	background-size: cover;
+    background-position: center 20%;
+    background-repeat:no-repeat;
+	height:250px;
+    color: #090a0a;
+    padding:40px;
+    position: relative;
+    
+}
+header img {
+	position: absolute;
+	top: 29px;
+	left: 49px;
+	width: 100px;
+	height: 100px;
+	
+}
+
+
+section {
+	text-align: center;
+}
+
+/*== NAVIGATION MENU STYLING ==*/
+
+nav {
+	background-color: #789BD0;
+	text-align: right;
+	padding: 15px;
+	position: absolute;
+	top: 10px;
+	right: 30px;
+}
+/*== NAVIGATION LINKS STYLING ==*/
+nav a{
+	color:white;
+	text-decoration: none;
+	padding: 15px;
+	font-size: 14px;
+}
+
+nav ul {
+ list-style-type: none;
+ padding: 0;
+ margin: 0;
+}
+
+nav li {
+  display:inline;
+  margin-right: 25px;
+}
+/*== HOVER STYLING ==*/
+
+nav a:hover{
+	color: #263B59;
+	background: #D9D4F2;
+	text-decoration: underline;
+	font-style: italic;
+}
+/*== FOCUS STYLING ==*/
+nav a:focus {
+color: #203B63;
+background: #496B9C;
+text-decoration: underline;
+font-style:italic;
+}
+
+/*== ACTIVE STYLING ==*/
+nav a:active {
+	background:lightsalmon;
+	color: #f5f5f7;
+}
+/*== BOX STYLING ==*/
+nav li {
+	display: inline-block;
+	margin: 15px;
+	border: 2px solid #A9C9F0;
+}
+nav a:link{
+	display:block;
+	padding:3px 10px;
+	text-decoration: none;
+	color: #203B63;
+	background: #496B9C;
+}
+
+
+
+.button {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	text-decoration: none;
+	
+}
+.button img {
+    width: 25px;
+	height: auto;
+	display: inline-block
+	
+}
+
+.image-container .button img {
+	width: 30px;
+}
+
+
+/*== MERCH ORDER FORM STYLING ==*/
+
+
+
+.merch-order-form {
+	padding: 110px 10%;
+	background-color: #789BD0;
+	text-align: center;
+}
+
+.merch-order-form  {
+    text-align: center;
+	font-size: 10px;
+	letter-spacing: normal;
+	color: #294675;
+	margin-bottom: 15px;
+}
+
+.merch-order-form h2 {
+	font-size: 55px;
+	font-weight: 400;
+	margin-bottom: 15px;
+}
+
+.merch-order-form label {
+    display: block;
+    margin: 12px 0;
+}
+
+
+
+.image-container {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 80px;
+	align-items: center;
+	padding: 20px;
+}
+.image-container img {
+	width:100%;
+	max-width: 400px;
+	object-fit:contain;
+}
+
+
+
+/*== MERCH IMAGES ==*/
+.merch-grid {
+	display: flex;
+	justify-content: center;
+	gap: 30px;
+}
+
+.merch-item {
+	width:300px;
+	padding: 15px;
+	text-align: center;
+	background-color: #496B9C;
+	box-sizing: border-box;
+}
+
+.merch-item img{
+	width: 100%;
+	height:250px;
+	object-fit:contain;
+	display: block;
+}
+
+  /*== FOOTER SECTION STYLING ==*/
+footer{
+	background:#496B9C;
+	padding-left: 20px;
+	padding-top: 1.5%;
+	text-align: center;
+	width: auto;
+	grid-column: 1/-1;
+	}
